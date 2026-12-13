@@ -1,0 +1,10 @@
+streamlit>=1.38.0
+tensorflow>=2.15.0
+pandas>=2.2.2
+numpy>=1.26.4
+pillow>=10.4.0
+google-genai>=0.3.0
+pymongo>=4.8.0
+python-dotenv>=1.0.1
+bcrypt>=4.2.0
+
