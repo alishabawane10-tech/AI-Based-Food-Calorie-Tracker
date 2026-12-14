@@ -57,4 +57,4 @@ if st.button("➡️ Submit", type="primary", use_container_width=True):
 
         st.success("✅ Food input captured successfully!")
         
-        st.switch_page("pages/5_Nutrient_Calculator.py")
+        st.switch_page("pages/4_Nutrient_Calculator.py")

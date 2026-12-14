@@ -54,4 +54,4 @@ if "healthy_swaps_data" in st.session_state:
             
             st.markdown("---")
 if st.button("Log Another Meal", use_container_width=True):
-    st.switch_page("pages/4_Food_Input.py")
+    st.switch_page("pages/3_Food_Input.py")

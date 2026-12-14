@@ -110,4 +110,4 @@ else:
             }
             update_user_profile(user["email"], updates)
             st.session_state["user"].update(updates)
-            st.switch_page("pages/3_Daily_Calorie_Target.py")
+            st.switch_page("pages/2_Daily_Calorie_Target.py")

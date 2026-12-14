@@ -81,4 +81,4 @@ else:
     
 st.markdown("---")
 if st.button("💧Go to Water Tracker", type="primary", use_container_width=True):
-    st.switch_page("pages/6_Water_Tracker.py")
+    st.switch_page("pages/5_Water_Tracker.py")

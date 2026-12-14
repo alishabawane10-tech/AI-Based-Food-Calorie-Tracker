@@ -51,4 +51,4 @@ if consumed_l >= total_suggested_l:
     
 st.markdown("---")
 if st.button("🥗View Healthy Food Swaps", type="primary", use_container_width=True):
-    st.switch_page("pages/7_Healthy_Swaps.py")
+    st.switch_page("pages/6_Healthy_Swaps.py")

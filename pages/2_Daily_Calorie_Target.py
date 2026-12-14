@@ -56,4 +56,4 @@ c3.metric("Weight Loss Target (-400 kcal)", f"{max(1200, tdee - 400)} kcal/day")
 
 st.success("✅ Your daily calorie target has been calculated and stored. ")
 if st.button(" Add Food Image", type="primary", use_container_width=True):
-    st.switch_page("pages/4_Food_Input.py")
+    st.switch_page("pages/3_Food_Input.py")
