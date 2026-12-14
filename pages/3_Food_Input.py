@@ -16,7 +16,7 @@ st.write(f"Active Daily Calorie Limit: **{user['daily_calorie_goal']} kcal**")
 col1, col2 = st.columns(2)
 
 with col1:
-    st.subheader("1️⃣ Food Image Input")
+    st.subheader("1.Food Image Input")
     img_source = st.radio("Select Image Source:", ["Upload Image File", "Capture with Camera"], horizontal=True)
     food_image = None
 
@@ -33,11 +33,11 @@ with col1:
         st.image(food_image, caption="Uploaded Food Image", width=350)
 
 with col2:
-    st.subheader("2️⃣ Text Description Input")
+    st.subheader("2. Text Description Input")
     food_text = st.text_area(
         "Describe your food items and quantity:",
         height=180,
-        placeholder="Example: 2 Masala Dosa with sambar, or 1 bowl Dal Tadka with 2 Roti"
+        placeholder="Example: 1 ate 2 Masala Dosa with sambar, or 1 bowl Dal Tadka with 2 Roti"
     )
 
 if st.button("➡️ Submit", type="primary", use_container_width=True):
