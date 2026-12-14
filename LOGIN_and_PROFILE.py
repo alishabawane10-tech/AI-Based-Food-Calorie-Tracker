@@ -47,7 +47,7 @@ if st.session_state["user"] is None:
 
         with tab_login:
             with st.form("login_form"):
-                email = st.text_input("Email Address", placeholder="student@kdkce.edu.in")
+                email = st.text_input("Email Address", placeholder="abc@gmail.com")
                 password = st.text_input("Password", type="password")
                 if st.form_submit_button("Login", use_container_width=True, type="primary"):
                     user_record = login_user(email.strip().lower(), password)

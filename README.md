@@ -1,6 +1,6 @@
 # 🥗 AI - Based Food Calorie Tracker
 
-A 7-page intelligent dietary and hydration tracking web application built with **Python, Streamlit, TensorFlow/Keras (CNN), Google Gemini API, MongoDB Atlas, and IFCT/USDA Nutrition Datasets**.
+A intelligent dietary and hydration tracking web application built with **Python, Streamlit, TensorFlow/Keras (CNN), Google Gemini API, MongoDB Atlas, and IFCT/USDA Nutrition Datasets**.
 
 ---
 
@@ -29,7 +29,7 @@ A 7-page intelligent dietary and hydration tracking web application built with *
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com<your-username>/AI-Based-Food-Calorie-Tracker.git
+git clone https://github.com<your-username>/AI-Based-Food-Calorie-Tracker.git 
 cd AI-Based-Food-Calorie-Tracker
 
 # 2. Create and activate virtual environment
