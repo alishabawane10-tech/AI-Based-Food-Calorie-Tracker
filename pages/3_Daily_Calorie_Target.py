@@ -1,7 +1,7 @@
 import streamlit as st
 from database import get_user, update_user_profile
 
-st.set_page_config(page_title="Page 3: Daily Calorie Target", page_icon="🎯", layout="wide")
+st.set_page_config(page_title=" Daily Calorie Target", page_icon="🎯", layout="wide")
 
 if "user" not in st.session_state or st.session_state["user"] is None:
     st.warning("Please LOGIN first.")
